@@ -1,0 +1,24 @@
+# Database files (large binary, not for version control)
+*.db
+
+# Dependencies
+node_modules/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+
+# Local / secrets
+.env
+.env.local
+
+# OS / editor noise
+Thumbs.db
+.DS_Store
+*.swp
+*.swo
